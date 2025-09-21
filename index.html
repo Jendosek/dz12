@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm">
+        <h2>Реєстрація</h2>
+        
+        <label for="login">Логін:</label>
+        <input type="text" id="login" name="login" required>
+        <span id="loginError" class="error"></span>
+
+        <label for="email">Електронна пошта:</label>
+        <input type="email" id="email" name="email" required>
+        <span id="emailError" class="error"></span>
+
+        <label for="password">Пароль:</label>
+        <input type="password" id="password" name="password" required>
+        <span id="passwordError" class="error"></span>
+
+        <label for="checkbox">Запамятати мене</label>
+        <input type="checkbox" name="checkbox" id="checkbox">
+
+        <button id="submitBtn" type="submit">Підтвердити</button>
+    </form>
+
+    <div id="greeting">Гість</div>
+
+    <div id="message"></div>
+
+    <button id="clearBtn">Очистити всі дані</button>
+
+    <button id="translateBtn">Змінити мову</button>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
